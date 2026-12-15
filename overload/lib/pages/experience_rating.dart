@@ -3,7 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'package:overload/utils/constants.dart';
 import 'package:overload/widgets/common/default_header.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:overload/l10n/app_localizations.dart';
 import 'package:overload/widgets/experience-rating/aftercare.dart';
 import 'package:overload/widgets/experience-rating/rate-exit.dart';
 import 'package:overload/widgets/experience-rating/rate_exit_feedback.dart';

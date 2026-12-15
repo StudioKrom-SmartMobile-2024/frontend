@@ -17,9 +17,11 @@ We are proud to present "OVERLOAD," an app designed to help neurotypical individ
 
 ## Latest app version installation
 
-1. Download overload.apk on an Android device.
-2. Install the app.
+1. On an Android device, download the latest `overload-vX.Y.Z.apk` from the [Releases page](https://github.com/StudioKrom-SmartMobile-2024/frontend/releases/latest).
+2. Install the app (allow installing from unknown sources if prompted).
 3. Open the app.
+
+If you installed an older build (such as the previous `overload.apk` from this repository) and the install fails with a signature conflict, uninstall the old app first.
 
 If the app has bugs, issues or experience do not load please do get in touch.
 
@@ -28,7 +30,9 @@ If the app has bugs, issues or experience do not load please do get in touch.
 1. Follow [Flutter's getting started](https://docs.flutter.dev/get-started/install) guide all the way up until you've got a working version of Flutter on your selected devices.
 2. Open a terminal in the working directory.
 3. Run `flutter devices` to see the available devices. A device id should be visible the 2nd column.
-4. Run `flutter run -d {DEVICE_ID}`.
+4. Run `flutter run -d {DEVICE_ID}` from the `overload/` folder.
+
+To build a release APK, run `flutter build apk --release` in `overload/`. The APK ends up in `overload/build/app/outputs/flutter-apk/app-release.apk`.
 5. Open the app on the phone/emulator.
 6. Enjoy!
 
