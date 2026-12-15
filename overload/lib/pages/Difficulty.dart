@@ -2,14 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:overload/models/experience_difficulty_params.dart';
 import 'package:overload/models/experience_params.dart';
-import 'package:overload/models/experience_type.dart';
 import 'package:overload/utils/constants.dart';
 import 'package:overload/widgets/common/default_header.dart';
 import 'package:overload/widgets/common/gradient_button.dart';
 import 'package:overload/widgets/common/toggle_row.dart';
 import 'package:overload/widgets/intensity_buttons.dart';
 import 'package:overload/widgets/shapes/wave_painter.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:overload/l10n/app_localizations.dart';
 
 class DifficultyPage extends StatefulWidget {
   final ExperienceDifficultyParams params;

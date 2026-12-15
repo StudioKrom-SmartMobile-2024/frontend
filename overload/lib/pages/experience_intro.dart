@@ -6,7 +6,7 @@ import 'package:overload/models/experience_type.dart';
 import 'package:overload/widgets/shapes/wave_painter.dart';
 import 'package:overload/widgets/common/default_header.dart';
 import 'package:overload/widgets/common/gradient_button.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:overload/l10n/app_localizations.dart';
 
 class ExperienceIntro extends StatelessWidget {
   final ExperienceIntroParameters params;

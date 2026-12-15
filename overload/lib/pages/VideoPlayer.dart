@@ -11,7 +11,7 @@ import 'package:timer_count_down/timer_controller.dart';
 import 'package:timer_count_down/timer_count_down.dart';
 import 'package:vr_player/vr_player.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:overload/l10n/app_localizations.dart';
 
 class VideoPlayerPage extends StatefulWidget {
   final ExperienceParams params;

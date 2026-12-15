@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:overload/l10n/app_localizations.dart';
 import 'package:overload/widgets/common/cancel_button.dart';
 import 'package:overload/widgets/common/gradient_button.dart';
 import 'package:overload/widgets/experience-rating/emotion_selector.dart';

@@ -44,7 +44,7 @@ abstract class SoundManager {
 
     usedSources.add(source);
 
-    final handle = await soloud.play3d(source, posX, posY, posZ,
+    final handle = soloud.play3d(source, posX, posY, posZ,
         volume: vol, looping: loop);
     handles.add(handle);
   }

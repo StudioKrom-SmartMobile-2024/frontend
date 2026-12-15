@@ -7,7 +7,7 @@ import 'package:overload/models/experience_difficulty_params.dart';
 import 'package:overload/models/experience_intro_params.dart';
 import 'package:overload/models/experience_params.dart';
 import 'package:overload/models/experience_type.dart';
-import 'package:overload/pages/Difficulty.dart';
+import 'package:overload/pages/difficulty.dart';
 import 'package:overload/pages/experience_rating.dart';
 import 'package:overload/pages/settings.dart';
 import 'package:overload/pages/videoplayer.dart';
@@ -16,7 +16,7 @@ import 'package:overload/pages/welcome.dart';
 import 'package:overload/pages/home.dart';
 import 'package:overload/utils/constants.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:overload/l10n/app_localizations.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

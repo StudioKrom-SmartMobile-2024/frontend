@@ -64,7 +64,11 @@ class _MarqueeEffectState extends State<MarqueeEffect> {
 
   @override
   Widget build(BuildContext context) {
-    return ScrollNotificationInterceptor(
+    // The marquee is purely decorative. Keep it out of the semantics tree:
+    // an endless scrollable reports a bogus child count to accessibility
+    // services, which crashed the engine on startup.
+    return ExcludeSemantics(
+        child: ScrollNotificationInterceptor(
       child: LayoutBuilder(
         builder: (BuildContext context, BoxConstraints constraints) {
           final biggestWidth = constraints.biggest.width;
@@ -83,7 +87,9 @@ class _MarqueeEffectState extends State<MarqueeEffect> {
             child: ListView.builder(
               scrollDirection: Axis.horizontal,
               reverse: widget.isFromLTR,
-              itemCount: double.maxFinite.toInt(),
+              // null = unbounded list. double.maxFinite.toInt() (int64 max)
+              // overflowed the engine's 32-bit semantics scroll child count.
+              itemCount: null,
               itemBuilder: (context, index) {
                 final childIndex = index % widget.children.length;
                 final distance =
@@ -100,7 +106,7 @@ class _MarqueeEffectState extends State<MarqueeEffect> {
           );
         },
       ),
-    );
+    ));
   }
 
   @override
